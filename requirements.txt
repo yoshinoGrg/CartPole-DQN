@@ -1,0 +1,5 @@
+torch>=2.0
+gymnasium[classic-control]==1.4.0
+numpy
+matplotlib
+tqdm

@@ -1,0 +1,159 @@
+=================================================================
+CARTPOLE DQN TRAINING
+=================================================================
+Device: cuda
+Maximum episodes: 1000
+Episode:   10 | Reward:   21.0 | Avg100:   15.80 | Epsilon: 0.9846 | Loss: 0.00053
+Episode:   20 | Reward:   10.0 | Avg100:   18.90 | Epsilon: 0.9634 | Loss: 0.00003
+Validation reward: 103.50
+Best model saved!
+Episode:   30 | Reward:   17.0 | Avg100:   18.47 | Epsilon: 0.9467 | Loss: 0.01599
+Episode:   40 | Reward:   17.0 | Avg100:   20.07 | Epsilon: 0.9237 | Loss: 0.01205
+Episode:   50 | Reward:   21.0 | Avg100:   20.80 | Epsilon: 0.9023 | Loss: 0.04755
+Validation reward: 21.50
+Episode:   60 | Reward:   21.0 | Avg100:   20.15 | Epsilon: 0.8873 | Loss: 0.03487
+Episode:   70 | Reward:   25.0 | Avg100:   21.34 | Epsilon: 0.8627 | Loss: 0.02595
+Validation reward: 400.80
+Best model saved!
+Episode:   80 | Reward:   22.0 | Avg100:   22.31 | Epsilon: 0.8382 | Loss: 0.02097
+Episode:   90 | Reward:   72.0 | Avg100:   23.11 | Epsilon: 0.8142 | Loss: 0.04560
+Episode:  100 | Reward:   13.0 | Avg100:   23.58 | Epsilon: 0.7921 | Loss: 0.03328
+Validation reward: 171.90
+Episode:  110 | Reward:   40.0 | Avg100:   25.38 | Epsilon: 0.7661 | Loss: 0.04092
+Episode:  120 | Reward:   78.0 | Avg100:   26.02 | Epsilon: 0.7450 | Loss: 0.03573
+Validation reward: 210.50
+Episode:  130 | Reward:   10.0 | Avg100:   27.10 | Epsilon: 0.7244 | Loss: 0.04029
+Episode:  140 | Reward:   46.0 | Avg100:   28.25 | Epsilon: 0.6988 | Loss: 0.04992
+Episode:  150 | Reward:  127.0 | Avg100:   30.87 | Epsilon: 0.6653 | Loss: 0.07670
+Validation reward: 171.70
+Episode:  160 | Reward:   48.0 | Avg100:   33.68 | Epsilon: 0.6365 | Loss: 0.06089
+Episode:  170 | Reward:   15.0 | Avg100:   34.51 | Epsilon: 0.6138 | Loss: 0.11306
+Validation reward: 113.30
+Episode:  180 | Reward:   41.0 | Avg100:   38.24 | Epsilon: 0.5750 | Loss: 0.10951
+Episode:  190 | Reward:   35.0 | Avg100:   38.56 | Epsilon: 0.5569 | Loss: 0.06498
+Episode:  200 | Reward:   21.0 | Avg100:   39.29 | Epsilon: 0.5380 | Loss: 0.13264
+Validation reward: 81.90
+Episode:  210 | Reward:  134.0 | Avg100:   40.57 | Epsilon: 0.5140 | Loss: 0.13058
+Episode:  220 | Reward:   81.0 | Avg100:   40.61 | Epsilon: 0.4997 | Loss: 0.15846
+Validation reward: 79.10
+Episode:  230 | Reward:   11.0 | Avg100:   42.99 | Epsilon: 0.4748 | Loss: 0.18539
+Episode:  240 | Reward:  201.0 | Avg100:   43.92 | Epsilon: 0.4540 | Loss: 0.14640
+Episode:  250 | Reward:   24.0 | Avg100:   40.68 | Epsilon: 0.4463 | Loss: 0.25266
+Validation reward: 65.40
+Episode:  260 | Reward:   17.0 | Avg100:   39.18 | Epsilon: 0.4334 | Loss: 0.16496
+Episode:  270 | Reward:   42.0 | Avg100:   38.47 | Epsilon: 0.4210 | Loss: 0.19458
+Validation reward: 100.00
+Episode:  280 | Reward:   23.0 | Avg100:   39.81 | Epsilon: 0.3895 | Loss: 0.15018
+Episode:  290 | Reward:   32.0 | Avg100:   42.62 | Epsilon: 0.3671 | Loss: 0.17600
+Episode:  300 | Reward:  190.0 | Avg100:   49.55 | Epsilon: 0.3317 | Loss: 0.19676
+Validation reward: 231.20
+Episode:  310 | Reward:  388.0 | Avg100:   58.57 | Epsilon: 0.2906 | Loss: 0.22240
+Episode:  320 | Reward:   14.0 | Avg100:   62.55 | Epsilon: 0.2720 | Loss: 0.33918
+Validation reward: 148.70
+Episode:  330 | Reward:  160.0 | Avg100:   68.20 | Epsilon: 0.2450 | Loss: 0.26861
+Episode:  340 | Reward:   21.0 | Avg100:   69.37 | Epsilon: 0.2319 | Loss: 0.22035
+Episode:  350 | Reward:   37.0 | Avg100:   71.45 | Epsilon: 0.2235 | Loss: 0.25775
+Validation reward: 128.00
+Episode:  360 | Reward:   43.0 | Avg100:   78.05 | Epsilon: 0.2040 | Loss: 0.26772
+Episode:  370 | Reward:  105.0 | Avg100:   82.59 | Epsilon: 0.1900 | Loss: 0.25278
+Validation reward: 239.30
+Episode:  380 | Reward:  124.0 | Avg100:   80.93 | Epsilon: 0.1789 | Loss: 0.32316
+Episode:  390 | Reward:   38.0 | Avg100:   81.64 | Epsilon: 0.1678 | Loss: 0.26552
+Episode:  400 | Reward:  118.0 | Avg100:   80.70 | Epsilon: 0.1535 | Loss: 0.32708
+Validation reward: 152.60
+Episode:  410 | Reward:  144.0 | Avg100:   75.86 | Epsilon: 0.1414 | Loss: 0.36621
+Episode:  420 | Reward:   50.0 | Avg100:   84.00 | Epsilon: 0.1231 | Loss: 0.33526
+Validation reward: 150.90
+Episode:  430 | Reward:  134.0 | Avg100:   86.87 | Epsilon: 0.1086 | Loss: 0.29688
+Episode:  440 | Reward:   33.0 | Avg100:   89.62 | Epsilon: 0.1006 | Loss: 0.37708
+Episode:  450 | Reward:   16.0 | Avg100:   94.64 | Epsilon: 0.0929 | Loss: 0.32931
+Validation reward: 111.30
+Episode:  460 | Reward:   99.0 | Avg100:   92.29 | Epsilon: 0.0871 | Loss: 0.33175
+Episode:  470 | Reward:  108.0 | Avg100:   95.61 | Epsilon: 0.0792 | Loss: 0.33897
+Validation reward: 172.00
+Episode:  480 | Reward:   99.0 | Avg100:   96.89 | Epsilon: 0.0741 | Loss: 0.37764
+Episode:  490 | Reward:  114.0 | Avg100:   99.53 | Epsilon: 0.0683 | Loss: 0.32413
+Episode:  500 | Reward:   24.0 | Avg100:   98.06 | Epsilon: 0.0638 | Loss: 0.40642
+Validation reward: 97.90
+Episode:  510 | Reward:  102.0 | Avg100:   98.31 | Epsilon: 0.0592 | Loss: 0.34072
+Episode:  520 | Reward:  159.0 | Avg100:   97.98 | Epsilon: 0.0525 | Loss: 0.35163
+Validation reward: 259.60
+Episode:  530 | Reward:  223.0 | Avg100:  105.06 | Epsilon: 0.0445 | Loss: 0.35331
+Episode:  540 | Reward:  104.0 | Avg100:  113.77 | Epsilon: 0.0390 | Loss: 0.28063
+Episode:  550 | Reward:  201.0 | Avg100:  120.00 | Epsilon: 0.0350 | Loss: 0.30788
+Validation reward: 128.40
+Episode:  560 | Reward:  285.0 | Avg100:  138.48 | Epsilon: 0.0293 | Loss: 0.27363
+Episode:  570 | Reward:  208.0 | Avg100:  157.71 | Epsilon: 0.0243 | Loss: 0.26603
+Validation reward: 98.50
+Episode:  580 | Reward:  183.0 | Avg100:  174.47 | Epsilon: 0.0212 | Loss: 0.30210
+Episode:  590 | Reward:  164.0 | Avg100:  195.34 | Epsilon: 0.0183 | Loss: 0.24830
+Episode:  600 | Reward:  500.0 | Avg100:  215.45 | Epsilon: 0.0162 | Loss: 0.26402
+Validation reward: 163.30
+Episode:  610 | Reward:  189.0 | Avg100:  228.60 | Epsilon: 0.0150 | Loss: 0.21197
+Episode:  620 | Reward:  191.0 | Avg100:  232.71 | Epsilon: 0.0141 | Loss: 0.24562
+Validation reward: 167.30
+Episode:  630 | Reward:  176.0 | Avg100:  229.30 | Epsilon: 0.0135 | Loss: 0.24523
+Episode:  640 | Reward:  178.0 | Avg100:  229.97 | Epsilon: 0.0129 | Loss: 0.20595
+Episode:  650 | Reward:  183.0 | Avg100:  234.23 | Epsilon: 0.0124 | Loss: 0.19537
+Validation reward: 173.60
+Episode:  660 | Reward:  244.0 | Avg100:  230.33 | Epsilon: 0.0119 | Loss: 0.16356
+Episode:  670 | Reward:  500.0 | Avg100:  242.27 | Epsilon: 0.0113 | Loss: 0.15886
+Validation reward: 500.00
+Best model saved!
+Episode:  680 | Reward:  500.0 | Avg100:  267.91 | Epsilon: 0.0108 | Loss: 0.14105
+Episode:  690 | Reward:  500.0 | Avg100:  287.61 | Epsilon: 0.0105 | Loss: 0.11210
+Episode:  700 | Reward:  234.0 | Avg100:  297.87 | Epsilon: 0.0103 | Loss: 0.10540
+Validation reward: 12.50
+Episode:  710 | Reward:  230.0 | Avg100:  291.62 | Epsilon: 0.0103 | Loss: 0.15439
+Episode:  720 | Reward:  129.0 | Avg100:  280.07 | Epsilon: 0.0103 | Loss: 0.09171
+Validation reward: 258.60
+Episode:  730 | Reward:  132.0 | Avg100:  276.15 | Epsilon: 0.0102 | Loss: 0.17937
+Episode:  740 | Reward:  131.0 | Avg100:  274.07 | Epsilon: 0.0102 | Loss: 0.12374
+Episode:  750 | Reward:   14.0 | Avg100:  277.49 | Epsilon: 0.0101 | Loss: 0.23340
+Validation reward: 12.80
+Episode:  760 | Reward:  309.0 | Avg100:  264.94 | Epsilon: 0.0101 | Loss: 0.17943
+Episode:  770 | Reward:  278.0 | Avg100:  233.42 | Epsilon: 0.0101 | Loss: 0.19206
+Validation reward: 413.20
+Episode:  780 | Reward:  500.0 | Avg100:  202.03 | Epsilon: 0.0101 | Loss: 0.20663
+Episode:  790 | Reward:  194.0 | Avg100:  186.40 | Epsilon: 0.0101 | Loss: 0.24385
+Episode:  800 | Reward:  264.0 | Avg100:  167.74 | Epsilon: 0.0101 | Loss: 0.32811
+Validation reward: 158.20
+Episode:  810 | Reward:  136.0 | Avg100:  165.69 | Epsilon: 0.0101 | Loss: 0.27955
+Episode:  820 | Reward:  279.0 | Avg100:  174.80 | Epsilon: 0.0100 | Loss: 0.34172
+Validation reward: 500.00
+Episode:  830 | Reward:   49.0 | Avg100:  171.87 | Epsilon: 0.0100 | Loss: 0.21163
+Episode:  840 | Reward:   31.0 | Avg100:  163.68 | Epsilon: 0.0100 | Loss: 0.31093
+Episode:  850 | Reward:   21.0 | Avg100:  143.54 | Epsilon: 0.0100 | Loss: 0.34219
+Validation reward: 20.80
+Episode:  860 | Reward:  121.0 | Avg100:  139.79 | Epsilon: 0.0100 | Loss: 0.30808
+Episode:  870 | Reward:  119.0 | Avg100:  138.09 | Epsilon: 0.0100 | Loss: 0.29555
+Validation reward: 500.00
+Episode:  880 | Reward:  119.0 | Avg100:  139.70 | Epsilon: 0.0100 | Loss: 0.45652
+Episode:  890 | Reward:  133.0 | Avg100:  122.59 | Epsilon: 0.0100 | Loss: 0.43190
+Episode:  900 | Reward:  144.0 | Avg100:  123.07 | Epsilon: 0.0100 | Loss: 0.41806
+Validation reward: 127.90
+Episode:  910 | Reward:  227.0 | Avg100:  125.97 | Epsilon: 0.0100 | Loss: 0.38761
+Episode:  920 | Reward:  175.0 | Avg100:  128.75 | Epsilon: 0.0100 | Loss: 0.49772
+Validation reward: 136.10
+Episode:  930 | Reward:  104.0 | Avg100:  129.83 | Epsilon: 0.0100 | Loss: 0.40908
+Episode:  940 | Reward:  114.0 | Avg100:  131.85 | Epsilon: 0.0100 | Loss: 0.50608
+Episode:  950 | Reward:  500.0 | Avg100:  152.58 | Epsilon: 0.0100 | Loss: 0.50952
+Validation reward: 323.70
+Episode:  960 | Reward:  500.0 | Avg100:  174.83 | Epsilon: 0.0100 | Loss: 0.55475
+Episode:  970 | Reward:  500.0 | Avg100:  206.60 | Epsilon: 0.0100 | Loss: 0.50402
+Validation reward: 29.60
+Episode:  980 | Reward:  186.0 | Avg100:  222.38 | Epsilon: 0.0100 | Loss: 0.57510
+Episode:  990 | Reward:  500.0 | Avg100:  219.94 | Epsilon: 0.0100 | Loss: 0.47257
+Episode: 1000 | Reward:  126.0 | Avg100:  213.13 | Epsilon: 0.0100 | Loss: 0.56256
+Validation reward: 124.00
+
+=================================================================
+TRAINING COMPLETE
+=================================================================
+Episodes trained: 1000
+Best training reward: 500.0
+Best validation reward: 500.0
+Final average reward: 213.13
+Training time: 306.01 seconds
+Models saved in models/
+Metrics saved in results/

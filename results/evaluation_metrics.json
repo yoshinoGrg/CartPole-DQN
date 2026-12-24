@@ -1,0 +1,32 @@
+{
+    "Random Agent": {
+        "episodes": 100,
+        "mean_reward": 21.76,
+        "std_reward": 12.116538492923837,
+        "median_reward": 18.0,
+        "min_reward": 9.0,
+        "max_reward": 71.0,
+        "success_rate": 0.0,
+        "perfect_rate": 0.0
+    },
+    "Best DQN": {
+        "episodes": 100,
+        "mean_reward": 500.0,
+        "std_reward": 0.0,
+        "median_reward": 500.0,
+        "min_reward": 500.0,
+        "max_reward": 500.0,
+        "success_rate": 100.0,
+        "perfect_rate": 100.0
+    },
+    "Final DQN": {
+        "episodes": 100,
+        "mean_reward": 123.65,
+        "std_reward": 11.455116628376027,
+        "median_reward": 125.0,
+        "min_reward": 14.0,
+        "max_reward": 132.0,
+        "success_rate": 0.0,
+        "perfect_rate": 0.0
+    }
+}

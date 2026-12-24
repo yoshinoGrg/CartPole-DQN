@@ -1,0 +1,63 @@
+============================================================
+INDEPENDENT DQN EVALUATION
+============================================================
+
+Evaluating random agent...
+Completed: 20/100
+Completed: 40/100
+Completed: 60/100
+Completed: 80/100
+Completed: 100/100
+
+Evaluating best DQN model...
+Completed: 20/100
+Completed: 40/100
+Completed: 60/100
+Completed: 80/100
+Completed: 100/100
+
+Evaluating final DQN model...
+Completed: 20/100
+Completed: 40/100
+Completed: 60/100
+Completed: 80/100
+Completed: 100/100
+
+============================================================
+Random Agent
+============================================================
+episodes: 100.00
+mean_reward: 21.76
+std_reward: 12.12
+median_reward: 18.00
+min_reward: 9.00
+max_reward: 71.00
+success_rate: 0.00
+perfect_rate: 0.00
+
+============================================================
+Best DQN
+============================================================
+episodes: 100.00
+mean_reward: 500.00
+std_reward: 0.00
+median_reward: 500.00
+min_reward: 500.00
+max_reward: 500.00
+success_rate: 100.00
+perfect_rate: 100.00
+
+============================================================
+Final DQN
+============================================================
+episodes: 100.00
+mean_reward: 123.65
+std_reward: 11.46
+median_reward: 125.00
+min_reward: 14.00
+max_reward: 132.00
+success_rate: 0.00
+perfect_rate: 0.00
+
+Evaluation complete.
+Results saved in results/

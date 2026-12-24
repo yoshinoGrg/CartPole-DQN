@@ -1,0 +1,25 @@
+import torch
+
+ENV_NAME = "CartPole-v1"
+
+STATE_DIM = 4
+ACTION_DIM = 2
+HIDDEN_DIM = 128
+
+LEARNING_RATE = 0.001
+GAMMA = 0.99
+
+EPSILON_START = 1.0
+EPSILON_END = 0.01
+EPSILON_DECAY = 10000
+
+BATCH_SIZE = 64
+BUFFER_SIZE = 50000
+
+TARGET_UPDATE = 500
+EPISODES = 1000
+SEED = 42
+
+DEVICE = torch.device(
+    "cuda" if torch.cuda.is_available() else "cpu"
+)
